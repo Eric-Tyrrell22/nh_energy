@@ -77,8 +77,8 @@
   {
     "supplier_name": "ENH Power",
     "plan_name": "Simple Power 12 - Residential",
-    "price_per_kwh": 0.1519,
-    "last_updated": "2026-11-23T00:00:00.000Z",
+    "price_per_kwh": 0.1479,
+    "last_updated": "2026-12-08T00:00:00.000Z",
     "pricing_type": "Fixed",
     "is_monthly_charge": false,
     "is_intro_price": false,
@@ -92,8 +92,8 @@
   {
     "supplier_name": "SmartEnergy",
     "plan_name": "SmartEnergy -  Web Only Rate",
-    "price_per_kwh": 0.155,
-    "last_updated": "2026-11-23T00:00:00.000Z",
+    "price_per_kwh": 0.1362,
+    "last_updated": "2026-12-07T00:00:00.000Z",
     "pricing_type": "Fixed",
     "is_monthly_charge": false,
     "is_intro_price": false,
